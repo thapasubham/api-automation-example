@@ -30,7 +30,7 @@ func main() {
 
 func greetings(w http.ResponseWriter, r *http.Request) {
 	w.WriteHeader(http.StatusOK)
-	fmt.Fprint(w, "Hello World!!")
+	fmt.Fprint(w, "Hello World!")
 }
 func (u *UserStore) uploadUser(w http.ResponseWriter, r *http.Request) {
 	if r.Method != http.MethodPost {
